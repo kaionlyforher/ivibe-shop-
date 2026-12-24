@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Каталог iVIBE: шесть устройств и аксессуаров." name="description"/>
+<meta content="#f7f8fa" name="theme-color"/>
+<title>Каталог — iVIBE</title>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+<header class="site-header">
+<div class="header-inner">
+<a aria-label="iVIBE — главная" class="logo" href="index.html">iVIBE<span>.</span></a>
+<nav aria-label="Основная навигация" class="main-nav">
+<a href="index.html">Главная</a>
+<a aria-current="page" href="catalog.html">Каталог</a>
+<a href="info.html">О нас</a>
+<a href="info.html#contact-info">Контакты</a>
+</nav>
+<form action="catalog.html" class="header-search" method="get" role="search">
+<label class="visually-hidden" for="site-search">Поиск по каталогу</label>
+<input id="site-search" name="q" placeholder="Поиск…" type="search"/>
+<button aria-label="Найти" class="search-submit" type="submit">Найти</button>
+</form>
+<a aria-label="Перейти к корзине" class="cart-link" href="cart.html">Корзина</a>
+</div>
+</header>
+<main class="container page-main">
+<div class="page-intro">
+<p class="eyebrow">ВСЁ ДЛЯ ВАШИХ ИДЕЙ</p>
+<h1>Каталог устройств</h1>
+<p>Шесть устройств — от смартфона до аксессуаров. Ознакомьтесь с ассортиментом и выберите подходящее устройство.</p>
+</div>
+<section class="catalog-layout">
+<aside class="filter-panel" aria-label="Фильтр товаров">
+<h2>Фильтр</h2>
+<form class="filter-form" action="catalog.html" method="get">
+<fieldset>
+<legend>Категория</legend>
+<label><input type="checkbox" name="category" value="iphone"/> Смартфоны</label>
+<label><input type="checkbox" name="category" value="mac"/> Компьютеры</label>
+<label><input type="checkbox" name="category" value="ipad"/> Планшеты</label>
+<label><input type="checkbox" name="category" value="audio"/> Аудио</label>
+<label><input type="checkbox" name="category" value="accessories"/> Аксессуары</label>
+</fieldset>
+<fieldset>
+<legend>Наличие</legend>
+<label><input type="radio" name="stock" value="all" checked/> Все</label>
+<label><input type="radio" name="stock" value="in"/> В наличии</label>
+<label><input type="radio" name="stock" value="out"/> Под заказ</label>
+</fieldset>
+<div class="form-field">
+<label for="sort">Сортировка</label>
+<select id="sort" name="sort">
+<option value="default">По умолчанию</option>
+<option value="price-asc">По возрастанию цены</option>
+<option value="price-desc">По убыванию цены</option>
+<option value="name">По названию</option>
+</select>
+</div>
+<button class="button-link filter-submit" type="submit">Применить</button>
+</form>
+</aside>
+<div class="catalog-results">
+<div class="catalog-toolbar">
+<span>Показано 6 товаров</span>
+</div>
+<div class="catalog-grid" id="catalog-grid">
+<article class="product-card catalog-product" data-category="iphone" data-price="79990" data-stock="true">
+<a href="product1.html" class="product-card-link">
+<div class="product-image">
+<img alt="iPhone 16" loading="lazy" src="images/iphone.svg"/>
+</div>
+</a>
+<div class="product-info">
+<p class="category-label">Смартфоны</p>
+<h2><b>iPhone 16</b></h2>
+<p class="product-description"><i>Яркий дисплей, быстрая работа и камера для повседневных историй.</i></p>
+<p class="price">79 990 ₽</p>
+<div class="card-actions">
+<button class="small-button buy-button" type="button">Добавить в корзину</button>
+<a class="small-button" href="product1.html">Подробнее</a>
+</div>
+</div>
+</article>
+<article class="product-card catalog-product" data-category="mac" data-price="99990" data-stock="true">
+<a href="product2.html" class="product-card-link">
+<div class="product-image">
+<img alt="MacBook Air" loading="lazy" src="images/macbook.svg"/>
+</div>
+</a>
+<div class="product-info">
+<p class="category-label">Компьютеры</p>
+<h2><b>MacBook Air</b></h2>
+<p class="product-description"><i>Лёгкий ноутбук для учёбы, работы и новых проектов.</i></p>
+<p class="price">99 990 ₽</p>
+<div class="card-actions">
+<button class="small-button buy-button" type="button">Добавить в корзину</button>
+<a class="small-button" href="product2.html">Подробнее</a>
+</div>
+</div>
+</article>
+<article class="product-card catalog-product" data-category="ipad" data-price="44990" data-stock="true">
+<a href="product3.html" class="product-card-link">
+<div class="product-image">
+<img alt="iPad Air" loading="lazy" src="images/ipad.svg"/>
+</div>
+</a>
+<div class="product-info">
+<p class="category-label">Планшеты</p>
+<h2><b>iPad Air</b></h2>
+<p class="product-description"><i>Планшет для заметок, чтения, творчества и видео.</i></p>
+<p class="price">44 990 ₽</p>
+<div class="card-actions">
+<button class="small-button buy-button" type="button">Добавить в корзину</button>
+<a class="small-button" href="product3.html">Подробнее</a>
+</div>
+</div>
+</article>
+<article class="product-card catalog-product" data-category="audio" data-price="12990" data-stock="true">
+<a href="product4.html" class="product-card-link">
+<div class="product-image">
+<img alt="AirPods" loading="lazy" src="images/airpods.svg"/>
+</div>
+</a>
+<div class="product-info">
+<p class="category-label">Аудио</p>
+<h2><b>AirPods</b></h2>
+<p class="product-description"><i>Беспроводные наушники для музыки, подкастов и звонков.</i></p>
+<p class="price">12 990 ₽</p>
+<div class="card-actions">
+<button class="small-button buy-button" type="button">Добавить в корзину</button>
+<a class="small-button" href="product4.html">Подробнее</a>
+</div>
+</div>
+</article>
+<article class="product-card catalog-product" data-category="accessories" data-price="29990" data-stock="true">
+<a href="product5.html" class="product-card-link">
+<div class="product-image">
+<img alt="Apple Watch" loading="lazy" src="images/watch.svg"/>
+</div>
+</a>
+<div class="product-info">
+<p class="category-label">Аксессуары</p>
+<h2><b>Apple Watch</b></h2>
+<p class="product-description"><i>Уведомления, тренировки и полезная информация на запястье.</i></p>
+<p class="price">29 990 ₽</p>
+<div class="card-actions">
+<button class="small-button buy-button" type="button">Добавить в корзину</button>
+<a class="small-button" href="product5.html">Подробнее</a>
+</div>
+</div>
+</article>
+<article class="product-card catalog-product" data-category="accessories" data-price="8990" data-stock="true">
+<a href="product6.html" class="product-card-link">
+<div class="product-image">
+<img alt="Magic Mouse" loading="lazy" src="images/mouse.svg"/>
+</div>
+</a>
+<div class="product-info">
+<p class="category-label">Аксессуары</p>
+<h2><b>Magic Mouse</b></h2>
+<p class="product-description"><i>Минималистичная беспроводная мышь для аккуратного рабочего места.</i></p>
+<p class="price">8 990 ₽</p>
+<div class="card-actions">
+<button class="small-button buy-button" type="button">Добавить в корзину</button>
+<a class="small-button" href="product6.html">Подробнее</a>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section class="contact-section section-block" id="contact">
+<p class="eyebrow">МЫ НА СВЯЗИ</p>
+<h2>Форма обратной связи</h2>
+<form action="mailto:ivibe@ivibe.com" class="contact-form" enctype="text/plain" method="post" novalidate>
+<div class="form-row">
+<div class="form-field">
+<label for="name">Имя</label>
+<input id="name" name="name" placeholder="Ваше имя" required="" type="text"/>
+</div>
+<div class="form-field">
+<label for="email">Электронная почта</label>
+<input id="email" name="email" placeholder="name@example.com" required="" type="email"/>
+</div>
+</div>
+<div class="form-field">
+<label for="contact-phone">Телефон</label>
+<input id="contact-phone" name="phone" type="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel"/>
+</div>
+<div class="form-field">
+<label for="subject">Тема обращения</label>
+<select id="subject" name="subject" required="">
+<option value="">Выберите тему</option>
+<option>Вопрос о товаре</option>
+<option>Доставка</option>
+<option>Другое</option>
+</select>
+</div>
+<div class="form-field">
+<label for="message">Сообщение</label>
+<textarea id="message" name="message" placeholder="Напишите ваше сообщение" required="" rows="4"></textarea>
+</div>
+<div class="form-field form-consent"><label><input type="checkbox" name="consent" required/> Согласен на обработку данных для ответа на обращение</label></div>
+<p class="form-message" aria-live="polite"></p>
+<button class="button-link" type="submit">Отправить</button>
+<p class="demo-note">После отправки откроется почтовое приложение.</p>
+</form>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container footer-grid">
+<div>
+<a class="logo logo-footer" href="index.html">iVIBE<span>.</span></a>
+<p>Технологии, которые вдохновляют.</p>
+<small>© 2026 iVIBE. Все права защищены.</small>
+</div>
+<div>
+<h3>Разделы</h3>
+<a href="index.html">Главная</a>
+<a href="catalog.html">Каталог</a>
+<a href="info.html">О нас</a>
+</div>
+<div>
+<h3>Контакты</h3>
+<a href="tel:+79532204331">+7 (953) 220-43-31</a>
+<a href="mailto:ivibe@ivibe.com">ivibe@ivibe.com</a>
+<a href="https://vk.com/" rel="noopener noreferrer" target="_blank">ВКонтакте ↗</a>
+<a href="https://www.pinterest.com/" rel="noopener noreferrer" target="_blank">Pinterest ↗</a>
+<a href="https://max.ru/" rel="noopener noreferrer" target="_blank">Max ↗</a>
+</div>
+</div>
+</footer>
+  <script src="scripts.js" defer></script>
+</body>
+</html>

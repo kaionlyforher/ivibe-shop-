@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="Корзина и оформление демонстрационного заказа iVIBE."/>
+<meta name="theme-color" content="#f7f8fa"/>
+<title>Корзина — iVIBE</title>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a aria-label="iVIBE — главная" class="logo" href="index.html">iVIBE<span>.</span></a>
+    <nav aria-label="Основная навигация" class="main-nav">
+      <a href="index.html">Главная</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="info.html">О нас</a>
+      <a href="info.html#contact-info">Контакты</a>
+    </nav>
+    <a aria-label="Корзина" aria-current="page" class="cart-link" href="cart.html">Корзина <span class="cart-count" data-cart-count>0</span></a>
+  </div>
+</header>
+<main class="container page-main">
+  <div class="page-intro">
+    <p class="eyebrow">ВАШ ВЫБОР</p>
+    <h1>Корзина</h1>
+    <p>Проверьте выбранные товары и заполните демонстрационную форму заказа.</p>
+  </div>
+  <section class="cart-panel" aria-labelledby="cart-title">
+    <div class="section-heading"><h2 id="cart-title">Товары в корзине</h2><a class="text-link" href="catalog.html">Продолжить покупки</a></div>
+    <div id="cart-items" aria-live="polite"></div>
+    <div class="cart-total"><strong>Итого:</strong><strong id="cart-total">0 ₽</strong></div>
+    <p id="cart-empty" class="empty-state">Корзина пока пуста. Перейдите в каталог и добавьте товары.</p>
+  </section>
+  <section class="contact-section section-block" aria-labelledby="checkout-title">
+    <p class="eyebrow">ОФОРМЛЕНИЕ</p>
+    <h2 id="checkout-title">Данные покупателя</h2>
+    <form class="contact-form" id="checkout-form" novalidate>
+      <div class="form-row">
+        <div class="form-field"><label for="order-name">Имя</label><input id="order-name" name="name" type="text" autocomplete="name" required minlength="2" placeholder="Ваше имя"/></div>
+        <div class="form-field"><label for="order-email">Электронная почта</label><input id="order-email" name="email" type="email" autocomplete="email" required placeholder="name@example.com"/></div>
+      </div>
+      <div class="form-field"><label for="order-phone">Телефон</label><input id="order-phone" name="phone" type="tel" autocomplete="tel" required pattern="[+0-9() -]{7,20}" placeholder="+7 (___) ___-__-__"/></div>
+      <div class="form-field"><label for="order-address">Адрес или способ получения</label><input id="order-address" name="address" type="text" required placeholder="Город, адрес или самовывоз"/></div>
+      <div class="form-field"><label for="order-comment">Комментарий к заказу</label><textarea id="order-comment" name="comment" rows="4" placeholder="Пожелания к заказу"></textarea></div>
+      <div class="form-field form-consent"><label><input type="checkbox" name="consent" required/> Подтверждаю корректность указанных данных</label></div>
+      <p class="form-message" id="checkout-message" aria-live="polite"></p>
+      <button class="button-link" type="submit">Подтвердить заказ</button>
+    </form>
+    <p class="demo-note">Демонстрационная версия: заказ формируется на стороне браузера и отправляется через почтовое приложение. Оплата на сайте не производится.</p>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><a class="logo logo-footer" href="index.html">iVIBE<span>.</span></a><p>Технологии, которые вдохновляют.</p><small>© 2026 iVIBE. Все права защищены.</small></div>
+    <div><h3>Разделы</h3><a href="index.html">Главная</a><a href="catalog.html">Каталог</a><a href="info.html">О магазине</a></div>
+    <div><h3>Контакты</h3><a href="tel:+79532204331">+7 (953) 220-43-31</a><a href="mailto:ivibe@ivibe.com">ivibe@ivibe.com</a></div>
+  </div>
+</footer>
+<script src="scripts.js" defer></script>
+</body>
+</html>
